@@ -23,7 +23,15 @@ and download de last release
 
 ## Input test cases
 
+### Test Case 001
 | Action  | Expected |
 | ------------- | ------------- |
 | Type '0' in field A  | 0  |
 | Type '0' in field B  | A= 0,000000 B= 0,000000 Resposta= 0,000000  |
+
+### Test Case 002
+| Action  | Expected |
+| ------------- | ------------- |
+| Type '0' in field A  | 0  |
+| Type '0' in field B  | A= 0,000000 B= 0,000000 Resposta= 0,000000  |
+

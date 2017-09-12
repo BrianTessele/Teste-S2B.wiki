@@ -32,6 +32,6 @@ and download de last release
 ### Test Case 002
 | Action  | Expected |
 | ------------- | ------------- |
-| Type '0' in field A  | 0  |
-| Type '0' in field B  | A= 0,000000 B= 0,000000 Resposta= 0,000000  |
+| Type '1' in field A  | 0  |
+| Type '0' in field B  | A= 1,000000 B= 0,000000 Resposta= 0,000000  |
 

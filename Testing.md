@@ -23,4 +23,7 @@ and download de last release
 
 ## Input test cases
 
-
+| Action  | Expected |
+| ------------- | ------------- |
+| Type '0' in field A  | 0  |
+| Type '0' in field B  | 0  |

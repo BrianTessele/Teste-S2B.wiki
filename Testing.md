@@ -2,7 +2,7 @@
 
 Open windows PowerShell and type:
 
-``java -version
+`java -version`
 
 java version "1.8.0_144"
 Java(TM) SE Runtime Environment (build 1.8.0_144-b01)

@@ -19,6 +19,8 @@ and download de last release
 
 ## Run
 
-    java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
+    java -cp sum-<RELEASE NUMBER>-SNAPSHOT.jar s2b.tst.sum.App
 
 ## Input test cases
+
+

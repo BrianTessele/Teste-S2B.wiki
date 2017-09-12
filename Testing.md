@@ -26,4 +26,4 @@ and download de last release
 | Action  | Expected |
 | ------------- | ------------- |
 | Type '0' in field A  | 0  |
-| Type '0' in field B  | 0  |
+| Type '0' in field B  | A= 0,000000 B= 0,000000 Resposta= 0,000000  |

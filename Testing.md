@@ -13,7 +13,7 @@ If the message is similar to this one:
 
 ## Get latest release
     
-    https://github.com/BrianTessele/Teste-S2B/releases
+   [Last Release]( https://github.com/BrianTessele/Teste-S2B/releases)
 
 and download de last release
 

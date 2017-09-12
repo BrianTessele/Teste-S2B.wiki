@@ -1,18 +1,24 @@
-# Install Java
+##  Install Java
 
 Open windows PowerShell and type:
 
-`java -version`
-
-java version "1.8.0_144"
-Java(TM) SE Runtime Environment (build 1.8.0_144-b01)
-Java HotSpot(TM) 64-Bit Server VM (build 25.144-b01, mixed mode)
+    `java -version`
 
 
+If the message is similar to this one:
 
+    java version "1.8.0_144"
+    Java(TM) SE Runtime Environment (build 1.8.0_144-b01)
+    Java HotSpot(TM) 64-Bit Server VM (build 25.144-b01, mixed mode)
 
-Get latest release
+## Get latest release
+    
+    https://github.com/BrianTessele/Teste-S2B/releases
 
-Run
+and download de last release
 
-Input test cases
+## Run
+
+    java -cp sum-0.0.2-SNAPSHOT.jar s2b.tst.sum.App
+
+## Input test cases
